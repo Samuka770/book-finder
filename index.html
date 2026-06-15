@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Finder</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Public API project</p>
+          <h1>Book Finder</h1>
+        </div>
+
+        <form class="search-panel" id="search-form">
+          <label for="search-input">Title</label>
+          <div class="search-row">
+            <input id="search-input" name="query" type="search" value="clean code" autocomplete="off" />
+            <button type="submit">Search</button>
+          </div>
+        </form>
+      </header>
+
+      <section class="status-strip" aria-live="polite">
+        <p id="result-status">Ready</p>
+        <div class="recent-searches" id="recent-searches" aria-label="Recent searches"></div>
+      </section>
+
+      <section class="featured-layout">
+        <article class="feature-card" id="feature-card"></article>
+        <section class="results-grid" id="results-grid" aria-label="Book results"></section>
+      </section>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
